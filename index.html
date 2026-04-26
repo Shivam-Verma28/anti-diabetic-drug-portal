@@ -1,0 +1,1842 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anti-Diabetic Drugs Learning Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <h1>💊 Anti-Diabetic Drugs Learning Portal</h1>
+            <p class="header-subtitle">Comprehensive guide for pharmacy students</p>
+        </div>
+    </header>
+
+    <nav>
+        <button class="nav-button active" onclick="showSection('home')">Home</button>
+        <button class="nav-button" onclick="showSection('drugs')">Drug Classification</button>
+        <button class="nav-button" onclick="showSection('drugDetails')">Drug Details</button>
+        <button class="nav-button" onclick="showSection('adverseEffects')">Adverse Effects</button>
+        <button class="nav-button" onclick="showSection('contraindications')">Contraindications</button>
+        <button class="nav-button" onclick="showSection('caseStudies')">Case Studies</button>
+        <button class="nav-button" onclick="showSection('revision')">Revision</button>
+    </nav>
+
+    <div class="container">
+        <!-- HOME SECTION -->
+        <div id="home" class="section active">
+            <div class="section-content">
+                <h2>Welcome to Anti-Diabetic Drugs Learning Portal</h2>
+                <p class="intro-text">
+                    <strong>Diabetes Mellitus</strong> is a chronic metabolic disorder characterized by hyperglycemia (elevated blood glucose levels) 
+                    resulting from defects in insulin secretion, insulin action, or both. With over 400 million people affected globally, 
+                    diabetes management is a critical healthcare challenge.
+                </p>
+                <p class="intro-text" style="margin-top: 15px;">
+                    <strong>Anti-diabetic drugs</strong> play a crucial role in diabetes management by:
+                </p>
+                <ul class="intro-text" style="margin-left: 20px; margin-top: 10px;">
+                    <li>Enhancing insulin secretion from pancreatic beta cells</li>
+                    <li>Improving insulin sensitivity in target tissues</li>
+                    <li>Reducing hepatic glucose production</li>
+                    <li>Slowing intestinal carbohydrate absorption</li>
+                    <li>Increasing urinary glucose excretion</li>
+                </ul>
+
+                <h3 style="margin-top: 25px;">How to Use This Portal</h3>
+                <p class="intro-text">
+                    This comprehensive learning resource covers the major classes of anti-diabetic drugs used in clinical practice. 
+                    Use the navigation menu above to explore:
+                </p>
+                <ul class="intro-text" style="margin-left: 20px; margin-top: 10px;">
+                    <li><strong>Drug Classification:</strong> View drugs organized by their pharmacological class</li>
+                    <li><strong>Drug Details:</strong> Deep dive into each drug with mechanisms, effects, and contraindications</li>
+                    <li><strong>Adverse Effects:</strong> Compare side effects across different drugs</li>
+                    <li><strong>Contraindications:</strong> Understand when each drug should NOT be used</li>
+                    <li><strong>Case Studies:</strong> Real-world clinical scenarios and learning points</li>
+                    <li><strong>Revision:</strong> Quick summary for exam preparation</li>
+                </ul>
+
+                <div class="info-box" style="margin-top: 30px;">
+                    <strong>📌 Key Takeaway:</strong> Understanding anti-diabetic drugs is essential for effective diabetes management. 
+                    Each drug class has unique mechanisms, benefits, and limitations. Proper drug selection based on patient factors 
+                    ensures optimal glycemic control and minimizes adverse effects.
+                </div>
+            </div>
+        </div>
+
+        <!-- DRUG CLASSIFICATION SECTION -->
+        <div id="drugs" class="section">
+            <div class="section-content">
+                <h2>Drug Classification</h2>
+                <p style="margin-bottom: 20px; color: #555;">
+                    Anti-diabetic drugs are classified into several categories based on their mechanism of action and structure. 
+                    Below are the main classes used in clinical practice:
+                </p>
+
+                <div class="drug-category">
+                    <h3>1. Biguanides 🔍</h3>
+                    <p><strong>Mechanism:</strong> Reduce hepatic glucose production and improve insulin sensitivity</p>
+                    <p><strong>Representative Drug:</strong> Metformin</p>
+                    <div class="drug-list">
+                        <div class="drug-item">
+                            <h4>Metformin</h4>
+                            <p>First-line antidiabetic agent</p>
+                            <p><small>Most widely prescribed</small></p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="drug-category">
+                    <h3>2. Sulfonylureas 💉</h3>
+                    <p><strong>Mechanism:</strong> Block KATP channels, stimulate insulin secretion from pancreatic beta cells</p>
+                    <p><strong>Key Drugs:</strong> Glibenclamide, Glimepiride, Gliclazide, Glipizide, Tolbutamide</p>
+                    <div class="drug-list">
+                        <div class="drug-item">
+                            <h4>Glibenclamide</h4>
+                            <p>1st generation, short-acting</p>
+                            <p><small>High hypoglycemia risk</small></p>
+                        </div>
+                        <div class="drug-item">
+                            <h4>Glimepiride</h4>
+                            <p>3rd generation, long-acting</p>
+                            <p><small>Once daily, moderate hypoglycemia risk</small></p>
+                        </div>
+                        <div class="drug-item">
+                            <h4>Gliclazide</h4>
+                            <p>3rd generation, intermediate-acting</p>
+                            <p><small>Good glycemic control</small></p>
+                        </div>
+                        <div class="drug-item">
+                            <h4>Glipizide</h4>
+                            <p>2nd generation, short-acting</p>
+                            <p><small>Rapid onset</small></p>
+                        </div>
+                        <div class="drug-item">
+                            <h4>Tolbutamide</h4>
+                            <p>1st generation, short-acting</p>
+                            <p><small>Rarely used currently</small></p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="drug-category">
+                    <h3>2b. Meglitinides (Phenylalanine Analogues) ⚡</h3>
+                    <p><strong>Mechanism:</strong> Rapid-acting KATP channel blockers with shorter duration</p>
+                    <p><strong>Key Drugs:</strong> Repaglinide, Nateglinide</p>
+                    <div class="drug-list">
+                        <div class="drug-item">
+                            <h4>Repaglinide</h4>
+                            <p>Short-acting rapid insulin secretagogue</p>
+                            <p><small>3 times daily with meals</small></p>
+                        </div>
+                        <div class="drug-item">
+                            <h4>Nateglinide</h4>
+                            <p>Rapid-acting meglitinide</p>
+                            <p><small>Taken 30 mins before meals</small></p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="drug-category">
+                    <h3>3. Insulin 🩸</h3>
+                    <p><strong>Mechanism:</strong> Replaces deficient endogenous insulin</p>
+                    <p><strong>Types:</strong> Rapid-acting, Short-acting, Intermediate, Long-acting</p>
+                    <div class="drug-list">
+                        <div class="drug-item">
+                            <h4>Insulin (Various Types)</h4>
+                            <p>Essential in Type 1 diabetes</p>
+                            <p><small>Also used in advanced Type 2 diabetes</small></p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="drug-category">
+                    <h3>3b. Thiazolidinediones (TZDs) 🎯</h3>
+                    <p><strong>Mechanism:</strong> PPAR-γ activators, improve insulin sensitivity</p>
+                    <p><strong>Key Drug:</strong> Pioglitazone</p>
+                    <div class="drug-list">
+                        <div class="drug-item">
+                            <h4>Pioglitazone</h4>
+                            <p>PPAR-γ agonist</p>
+                            <p><small>Improves insulin sensitivity in tissues</small></p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="drug-category">
+                    <h3>4. DPP-4 Inhibitors 🧬</h3>
+                    <p><strong>Mechanism:</strong> Inhibit dipeptidyl peptidase-4, increase incretin (GLP-1, GIP) levels</p>
+                    <p><strong>Key Drugs:</strong> Sitagliptin, Vildagliptin, Saxagliptin, Alogliptin, Linagliptin</p>
+                    <div class="drug-list">
+                        <div class="drug-item">
+                            <h4>Sitagliptin</h4>
+                            <p>Glucose-dependent action</p>
+                            <p><small>Once daily, low hypoglycemia risk</small></p>
+                        </div>
+                        <div class="drug-item">
+                            <h4>Vildagliptin</h4>
+                            <p>Potent DPP-4 inhibitor</p>
+                            <p><small>Twice daily dosing</small></p>
+                        </div>
+                        <div class="drug-item">
+                            <h4>Saxagliptin</h4>
+                            <p>Long-acting DPP-4 inhibitor</p>
+                            <p><small>Once daily</small></p>
+                        </div>
+                        <div class="drug-item">
+                            <h4>Alogliptin</h4>
+                            <p>DPP-4 inhibitor</p>
+                            <p><small>Once or twice daily</small></p>
+                        </div>
+                        <div class="drug-item">
+                            <h4>Linagliptin</h4>
+                            <p>DPP-4 inhibitor</p>
+                            <p><small>No renal dose adjustment needed</small></p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="drug-category">
+                    <h3>5. SGLT2 Inhibitors 🚽</h3>
+                    <p><strong>Mechanism:</strong> Inhibit renal glucose reabsorption, increase urinary glucose excretion</p>
+                    <p><strong>Key Drugs:</strong> Empagliflozin, Dapagliflozin, Canagliflozin</p>
+                    <div class="drug-list">
+                        <div class="drug-item">
+                            <h4>Empagliflozin</h4>
+                            <p>Novel mechanism of action</p>
+                            <p><small>Cardio-renal protective benefits</small></p>
+                        </div>
+                        <div class="drug-item">
+                            <h4>Dapagliflozin</h4>
+                            <p>SGLT2 inhibitor</p>
+                            <p><small>Weight loss and BP reduction</small></p>
+                        </div>
+                        <div class="drug-item">
+                            <h4>Canagliflozin</h4>
+                            <p>High-affinity SGLT2 inhibitor</p>
+                            <p><small>Potent glucose-lowering effect</small></p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="drug-category">
+                    <h3>6. Alpha-Glucosidase Inhibitors 🥕</h3>
+                    <p><strong>Mechanism:</strong> Slow intestinal carbohydrate absorption, reduce postprandial glucose</p>
+                    <p><strong>Key Drugs:</strong> Acarbose, Miglitol, Voglibose</p>
+                    <div class="drug-list">
+                        <div class="drug-item">
+                            <h4>Acarbose</h4>
+                            <p>Alpha-glucosidase inhibitor</p>
+                            <p><small>Most commonly used</small></p>
+                        </div>
+                        <div class="drug-item">
+                            <h4>Miglitol</h4>
+                            <p>Alpha-glucosidase inhibitor</p>
+                            <p><small>Taken with first bite of meal</small></p>
+                        </div>
+                        <div class="drug-item">
+                            <h4>Voglibose</h4>
+                            <p>Alpha-glucosidase inhibitor</p>
+                            <p><small>Used mainly in Asia</small></p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="drug-category">
+                    <h3>7. Amylin Analogues 💉</h3>
+                    <p><strong>Mechanism:</strong> Mimic amylin hormone, slow gastric emptying, reduce glucagon</p>
+                    <p><strong>Key Drug:</strong> Pramlintide</p>
+                    <div class="drug-list">
+                        <div class="drug-item">
+                            <h4>Pramlintide</h4>
+                            <p>Synthetic amylin analogue</p>
+                            <p><small>Used in Type 1 and Type 2 DM</small></p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="drug-category">
+                    <h3>8. Dopamine D2 Agonist 🧠</h3>
+                    <p><strong>Mechanism:</strong> Dopamine agonist, reduces prolactin, improves glucose control</p>
+                    <p><strong>Key Drug:</strong> Bromocriptine</p>
+                    <div class="drug-list">
+                        <div class="drug-item">
+                            <h4>Bromocriptine</h4>
+                            <p>Dopamine D2 agonist</p>
+                            <p><small>Improves HbA1c modestly</small></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- DRUG DETAILS SECTION -->
+        <div id="drugDetails" class="section">
+            <div class="section-content">
+                <h2>Detailed Drug Information</h2>
+                <p style="margin-bottom: 20px; color: #555;">Click on a drug to view detailed information including mechanism, effects, and contraindications.</p>
+
+                <!-- METFORMIN -->
+                <div class="drug-item" style="cursor: pointer; border-left: 4px solid #3498db;" onclick="toggleDrugDetails('metformin')">
+                    <h4>METFORMIN (Biguanide)</h4>
+                    <p><small>Click to expand details</small></p>
+                </div>
+                <div id="metformin" class="drug-details">
+                    <h3>Metformin - Complete Information</h3>
+                    
+                    <div class="info-box">
+                        <strong>Drug Class:</strong> Biguanide<br>
+                        <strong>Generic Name:</strong> Metformin<br>
+                        <strong>Brand Names:</strong> Glucophage, Diabex
+                    </div>
+
+                    <h4>Introduction</h4>
+                    <p>Metformin is the most commonly prescribed first-line antidiabetic agent worldwide. It is particularly effective in overweight patients with Type 2 diabetes and has been shown to reduce cardiovascular mortality.</p>
+
+                    <h4>Mechanism of Action</h4>
+                    <p><strong>Primary mechanisms:</strong></p>
+                    <ul style="margin-left: 20px;">
+                        <li>Decreases hepatic glucose production (gluconeogenesis)</li>
+                        <li>Improves insulin sensitivity in muscle and adipose tissues</li>
+                        <li>Increases glucose uptake in peripheral tissues</li>
+                        <li>Does NOT stimulate insulin secretion (non-insulinotropic)</li>
+                    </ul>
+
+                    <h4>Dosage</h4>
+                    <div class="info-box">
+                        <strong>Initial Dose:</strong> 500 mg once or twice daily<br>
+                        <strong>Maintenance Dose:</strong> 1500-2000 mg daily in divided doses<br>
+                        <strong>Maximum Dose:</strong> 2550 mg daily
+                    </div>
+
+                    <h4>Adverse Effects</h4>
+                    <ul style="margin-left: 20px;">
+                        <li><strong>Common:</strong> GI disturbances (nausea, vomiting, diarrhea), metallic taste, anorexia</li>
+                        <li><strong>Serious:</strong> Lactic acidosis (rare but life-threatening), vitamin B12 deficiency with long-term use</li>
+                    </ul>
+
+                    <h4>Contraindications</h4>
+                    <ul style="margin-left: 20px;">
+                        <li>Renal impairment (eGFR < 30 mL/min)</li>
+                        <li>Hepatic disease</li>
+                        <li>Acute illness, sepsis, severe infection</li>
+                        <li>Lactic acidosis history</li>
+                        <li>Pregnancy (especially first trimester)</li>
+                    </ul>
+
+                    <h4>Advantages</h4>
+                    <ul style="margin-left: 20px;">
+                        <li>Weight neutral or promotes mild weight loss</li>
+                        <li>No hypoglycemia when used alone</li>
+                        <li>Cardiovascular protective effect</li>
+                        <li>Cost-effective</li>
+                        <li>Well-tolerated</li>
+                    </ul>
+
+                    <h4>Drug Interactions</h4>
+                    <ul style="margin-left: 20px;">
+                        <li><strong>Contrast dyes:</strong> Increased lactic acidosis risk</li>
+                        <li><strong>ACE inhibitors/ARBs:</strong> Enhanced glycemic effect</li>
+                        <li><strong>Alcohol:</strong> Increased lactic acidosis risk</li>
+                    </ul>
+                </div>
+
+                <!-- GLIBENCLAMIDE -->
+                <div class="drug-item" style="cursor: pointer; border-left: 4px solid #e74c3c;" onclick="toggleDrugDetails('glibenclamide')">
+                    <h4>GLIBENCLAMIDE (Sulfonylurea)</h4>
+                    <p><small>Click to expand details</small></p>
+                </div>
+                <div id="glibenclamide" class="drug-details">
+                    <h3>Glibenclamide - Complete Information</h3>
+                    
+                    <div class="info-box">
+                        <strong>Drug Class:</strong> Sulfonylurea (1st generation)<br>
+                        <strong>Generic Name:</strong> Glibenclamide<br>
+                        <strong>Brand Names:</strong> Micronase, Daonil
+                    </div>
+
+                    <h4>Introduction</h4>
+                    <p>Glibenclamide is a short-acting sulfonylurea used to stimulate pancreatic beta cell insulin secretion. While effective, it carries higher hypoglycemia risk compared to newer agents.</p>
+
+                    <h4>Mechanism of Action</h4>
+                    <p><strong>Primary mechanism:</strong></p>
+                    <ul style="margin-left: 20px;">
+                        <li>Binds to ATP-sensitive K+ channels on beta cells</li>
+                        <li>Closes K+ channels, causing cell depolarization</li>
+                        <li>Triggers calcium influx and insulin exocytosis</li>
+                        <li>Glucose-independent mechanism (major concern)</li>
+                    </ul>
+
+                    <h4>Dosage</h4>
+                    <div class="info-box">
+                        <strong>Initial Dose:</strong> 2.5-5 mg once daily before breakfast<br>
+                        <strong>Maintenance Dose:</strong> 5-20 mg daily in divided doses<br>
+                        <strong>Maximum Dose:</strong> 20 mg daily
+                    </div>
+
+                    <h4>Adverse Effects</h4>
+                    <ul style="margin-left: 20px;">
+                        <li><strong>Common:</strong> Hypoglycemia (risk increases with age and renal impairment), weight gain</li>
+                        <li><strong>Other:</strong> Allergic reactions, GI disturbances, headache</li>
+                        <li><strong>Serious:</strong> SIADH (inappropriate ADH secretion), photosensitivity rash</li>
+                    </ul>
+
+                    <h4>Contraindications</h4>
+                    <ul style="margin-left: 20px;">
+                        <li>Type 1 diabetes</li>
+                        <li>Severe renal or hepatic impairment</li>
+                        <li>Severe infection or trauma</li>
+                        <li>Pregnancy and lactation</li>
+                        <li>Sulfonylurea allergy</li>
+                    </ul>
+
+                    <h4>Important Points</h4>
+                    <ul style="margin-left: 20px;">
+                        <li><strong>Hypoglycemia Risk:</strong> High - requires patient education</li>
+                        <li><strong>Weight Effect:</strong> Promotes weight gain due to increased insulin secretion</li>
+                        <li><strong>Duration:</strong> Long duration (16-24 hours) increases hypoglycemia risk</li>
+                        <li><strong>Elderly:</strong> Not recommended due to high hypoglycemia risk</li>
+                    </ul>
+                </div>
+
+                <!-- GLIMEPIRIDE -->
+                <div class="drug-item" style="cursor: pointer; border-left: 4px solid #9b59b6;" onclick="toggleDrugDetails('glimepiride')">
+                    <h4>GLIMEPIRIDE (Sulfonylurea)</h4>
+                    <p><small>Click to expand details</small></p>
+                </div>
+                <div id="glimepiride" class="drug-details">
+                    <h3>Glimepiride - Complete Information</h3>
+                    
+                    <div class="info-box">
+                        <strong>Drug Class:</strong> Sulfonylurea (3rd generation)<br>
+                        <strong>Generic Name:</strong> Glimepiride<br>
+                        <strong>Brand Names:</strong> Amaryl, Glimy
+                    </div>
+
+                    <h4>Introduction</h4>
+                    <p>Glimepiride is a newer, long-acting sulfonylurea with more favorable safety profile than first-generation agents. It provides better glucose control with reduced hypoglycemia incidence.</p>
+
+                    <h4>Mechanism of Action</h4>
+                    <p><strong>Similar to glibenclamide but with differences:</strong></p>
+                    <ul style="margin-left: 20px;">
+                        <li>Stimulates insulin secretion via beta cell K+ channel blockade</li>
+                        <li>Has additional extrapancreatic insulin-sensitizing effects</li>
+                        <li>More selective for pancreatic tissue</li>
+                        <li>Glucose-dependent component (safer)</li>
+                    </ul>
+
+                    <h4>Dosage</h4>
+                    <div class="info-box">
+                        <strong>Initial Dose:</strong> 1-2 mg once daily before breakfast<br>
+                        <strong>Maintenance Dose:</strong> 1-4 mg once daily<br>
+                        <strong>Maximum Dose:</strong> 8 mg daily
+                    </div>
+
+                    <h4>Adverse Effects</h4>
+                    <ul style="margin-left: 20px;">
+                        <li><strong>Common:</strong> Hypoglycemia (less frequent than glibenclamide), weight gain</li>
+                        <li><strong>Other:</strong> Nausea, vomiting, allergic reactions</li>
+                        <li><strong>Rare:</strong> Hepatotoxicity, hemolytic anemia</li>
+                    </ul>
+
+                    <h4>Contraindications</h4>
+                    <ul style="margin-left: 20px;">
+                        <li>Type 1 diabetes</li>
+                        <li>Acute complications (DKA, HHS)</li>
+                        <li>Severe renal or hepatic impairment</li>
+                        <li>Pregnancy and lactation</li>
+                        <li>Sulfonamide allergy</li>
+                    </ul>
+
+                    <h4>Advantages over Glibenclamide</h4>
+                    <ul style="margin-left: 20px;">
+                        <li>Once-daily dosing improves compliance</li>
+                        <li>Lower hypoglycemia risk</li>
+                        <li>Shorter duration of action</li>
+                        <li>Better for elderly and renal impairment patients</li>
+                        <li>Additional insulin-sensitizing effects</li>
+                    </ul>
+                </div>
+
+                <!-- INSULIN -->
+                <div class="drug-item" style="cursor: pointer; border-left: 4px solid #f39c12;" onclick="toggleDrugDetails('insulin')">
+                    <h4>INSULIN (Replacement Therapy)</h4>
+                    <p><small>Click to expand details</small></p>
+                </div>
+                <div id="insulin" class="drug-details">
+                    <h3>Insulin - Complete Information</h3>
+                    
+                    <div class="info-box">
+                        <strong>Drug Class:</strong> Peptide hormone<br>
+                        <strong>Sources:</strong> Porcine, bovine, human recombinant<br>
+                        <strong>Route:</strong> Subcutaneous (primary), IV (emergency)
+                    </div>
+
+                    <h4>Introduction</h4>
+                    <p>Insulin is the most effective glucose-lowering agent. It is essential in Type 1 diabetes and required in advanced Type 2 diabetes when oral agents fail. Recombinant human insulins are the current standard.</p>
+
+                    <h4>Types of Insulin</h4>
+                    <table style="margin: 15px 0;">
+                        <tr>
+                            <th>Type</th>
+                            <th>Onset</th>
+                            <th>Peak</th>
+                            <th>Duration</th>
+                        </tr>
+                        <tr>
+                            <td><strong>Rapid-acting</strong> (Lispro, Aspart, Glulisine)</td>
+                            <td>10-15 min</td>
+                            <td>30-60 min</td>
+                            <td>3-5 hours</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Short-acting</strong> (Regular, Actrapid)</td>
+                            <td>30 min</td>
+                            <td>2-4 hours</td>
+                            <td>6-8 hours</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Intermediate</strong> (NPH)</td>
+                            <td>1-2 hours</td>
+                            <td>4-12 hours</td>
+                            <td>12-18 hours</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Long-acting</strong> (Detemir, Glargine, Degludec)</td>
+                            <td>1-2 hours</td>
+                            <td>Minimal peak</td>
+                            <td>18-24 hours or more</td>
+                        </tr>
+                    </table>
+
+                    <h4>Mechanism of Action</h4>
+                    <ul style="margin-left: 20px;">
+                        <li>Binds to insulin receptors on target cells</li>
+                        <li>Increases glucose uptake in muscle and fat</li>
+                        <li>Promotes glycogenesis and inhibits glycogenolysis</li>
+                        <li>Promotes lipogenesis and protein synthesis</li>
+                        <li>Inhibits gluconeogenesis and lipolysis</li>
+                    </ul>
+
+                    <h4>Dosage</h4>
+                    <div class="info-box">
+                        <strong>Highly individualized based on:</strong><br>
+                        • Body weight (0.5-1 unit/kg/day initially)<br>
+                        • Blood glucose levels<br>
+                        • Physical activity<br>
+                        • Diet composition<br>
+                        <strong>Typical Range:</strong> 20-50 units daily
+                    </div>
+
+                    <h4>Adverse Effects</h4>
+                    <ul style="margin-left: 20px;">
+                        <li><strong>Hypoglycemia:</strong> Most common and serious (confusion, seizures, coma, death)</li>
+                        <li><strong>Weight Gain:</strong> Due to anabolic effects and extra calories from increased intake</li>
+                        <li><strong>Lipodystrophy:</strong> Subcutaneous fat atrophy or hypertrophy at injection sites</li>
+                        <li><strong>Allergic Reactions:</strong> Rare with human insulin</li>
+                        <li><strong>Edema:</strong> Initial fluid retention</li>
+                    </ul>
+
+                    <h4>Contraindications</h4>
+                    <ul style="margin-left: 20px;">
+                        <li>Hypoglycemia (relative - glucose must be given)</li>
+                        <li>Insulin allergy (rare with human insulin)</li>
+                    </ul>
+
+                    <h4>Precautions</h4>
+                    <ul style="margin-left: 20px;">
+                        <li>Monitor blood glucose regularly</li>
+                        <li>Rotate injection sites to prevent lipodystrophy</li>
+                        <li>Educate patient on hypoglycemia recognition and treatment</li>
+                        <li>Adjust dose during illness, stress, or changed activity</li>
+                    </ul>
+                </div>
+
+                <!-- SITAGLIPTIN -->
+                <div class="drug-item" style="cursor: pointer; border-left: 4px solid #1abc9c;" onclick="toggleDrugDetails('sitagliptin')">
+                    <h4>SITAGLIPTIN (DPP-4 Inhibitor)</h4>
+                    <p><small>Click to expand details</small></p>
+                </div>
+                <div id="sitagliptin" class="drug-details">
+                    <h3>Sitagliptin - Complete Information</h3>
+                    
+                    <div class="info-box">
+                        <strong>Drug Class:</strong> DPP-4 Inhibitor (Gliptin)<br>
+                        <strong>Generic Name:</strong> Sitagliptin<br>
+                        <strong>Brand Names:</strong> Januvia, Sitaplin
+                    </div>
+
+                    <h4>Introduction</h4>
+                    <p>Sitagliptin is a DPP-4 inhibitor that works by enhancing the effect of endogenous incretins. It provides glucose-dependent glycemic control without causing hypoglycemia or weight gain.</p>
+
+                    <h4>Mechanism of Action</h4>
+                    <p><strong>Incretin pathway enhancement:</strong></p>
+                    <ul style="margin-left: 20px;">
+                        <li>Inhibits dipeptidyl peptidase-4 (DPP-4) enzyme</li>
+                        <li>Prevents degradation of GLP-1 and GIP (incretins)</li>
+                        <li>Increases insulin secretion only when glucose is elevated (glucose-dependent)</li>
+                        <li>Does not cause hypoglycemia when used alone</li>
+                    </ul>
+
+                    <h4>Dosage</h4>
+                    <div class="info-box">
+                        <strong>Usual Dose:</strong> 100 mg once daily<br>
+                        <strong>Dose Adjustment:</strong> 50 mg in moderate renal impairment, 25 mg in severe impairment
+                    </div>
+
+                    <h4>Adverse Effects</h4>
+                    <ul style="margin-left: 20px;">
+                        <li><strong>Common:</strong> Upper respiratory tract infection, headache</li>
+                        <li><strong>Other:</strong> Nasopharyngitis, minor skin reactions</li>
+                        <li><strong>Rare:</strong> Pancreatitis, severe hypersensitivity reactions</li>
+                    </ul>
+
+                    <h4>Contraindications</h4>
+                    <ul style="margin-left: 20px;">
+                        <li>Type 1 diabetes (as monotherapy)</li>
+                        <li>DKA or HHS</li>
+                        <li>Personal history of pancreatitis</li>
+                        <li>Sitagliptin allergy</li>
+                    </ul>
+
+                    <h4>Advantages</h4>
+                    <ul style="margin-left: 20px;">
+                        <li>No hypoglycemia risk when used alone</li>
+                        <li>Weight neutral</li>
+                        <li>Once-daily dosing</li>
+                        <li>Oral administration</li>
+                        <li>Well-tolerated profile</li>
+                        <li>Safe in renal impairment (with dose adjustment)</li>
+                    </ul>
+
+                    <h4>Important Monitoring</h4>
+                    <ul style="margin-left: 20px;">
+                        <li>Monitor for signs of pancreatitis (severe abdominal pain)</li>
+                        <li>Assess renal function for dose adjustment</li>
+                        <li>Monitor blood glucose periodically</li>
+                    </ul>
+                </div>
+
+                <!-- EMPAGLIFLOZIN -->
+                <div class="drug-item" style="cursor: pointer; border-left: 4px solid #e67e22;" onclick="toggleDrugDetails('empagliflozin')">
+                    <h4>EMPAGLIFLOZIN (SGLT2 Inhibitor)</h4>
+                    <p><small>Click to expand details</small></p>
+                </div>
+                <div id="empagliflozin" class="drug-details">
+                    <h3>Empagliflozin - Complete Information</h3>
+                    
+                    <div class="info-box">
+                        <strong>Drug Class:</strong> SGLT2 Inhibitor (Gliflozin)<br>
+                        <strong>Generic Name:</strong> Empagliflozin<br>
+                        <strong>Brand Names:</strong> Jardiance, Empa
+                    </div>
+
+                    <h4>Introduction</h4>
+                    <p>Empagliflozin is an SGLT2 inhibitor that works through a novel mechanism - increasing urinary glucose excretion. It provides glycemic control with additional cardiovascular and renal protective benefits.</p>
+
+                    <h4>Mechanism of Action</h4>
+                    <p><strong>Renal glucose reabsorption inhibition:</strong></p>
+                    <ul style="margin-left: 20px;">
+                        <li>Inhibits sodium-glucose cotransporter 2 (SGLT2) in proximal tubule</li>
+                        <li>Blocks glucose reabsorption in kidneys</li>
+                        <li>Increases urinary glucose excretion (glucosuria)</li>
+                        <li>Reduces plasma glucose through renal mechanism</li>
+                        <li>Independent of insulin secretion</li>
+                    </ul>
+
+                    <h4>Dosage</h4>
+                    <div class="info-box">
+                        <strong>Usual Dose:</strong> 10 mg once daily<br>
+                        <strong>High Dose:</strong> 25 mg once daily if needed (monitor for adverse effects)<br>
+                        <strong>Timing:</strong> Can be taken with or without food
+                    </div>
+
+                    <h4>Adverse Effects</h4>
+                    <ul style="margin-left: 20px;">
+                        <li><strong>Common:</strong> Genital fungal infections (due to glucosuria), urinary tract infections</li>
+                        <li><strong>Other:</strong> Volume depletion, postural hypotension, thirst, polyuria</li>
+                        <li><strong>Serious:</strong> Diabetic ketoacidosis (even with normal glucose), acute kidney injury, fournier's gangrene (rare)</li>
+                        <li><strong>Rare:</strong> Mycotic infections, urinary tract cancer</li>
+                    </ul>
+
+                    <h4>Contraindications</h4>
+                    <ul style="margin-left: 20px;">
+                        <li>Type 1 diabetes</li>
+                        <li>DKA or HHS</li>
+                        <li>Severe renal impairment (eGFR < 20 mL/min)</li>
+                        <li>Recurrent urinary tract infections (relative)</li>
+                        <li>End-stage renal disease or dialysis</li>
+                        <li>Empagliflozin allergy</li>
+                    </ul>
+
+                    <h4>Advantages</h4>
+                    <ul style="margin-left: 20px;">
+                        <li>Cardiovascular protective effects (reduces MI, stroke, cardiovascular death)</li>
+                        <li>Renal protective effects (reduces albuminuria, delays CKD progression)</li>
+                        <li>Weight loss effect</li>
+                        <li>Reduces blood pressure</li>
+                        <li>No hypoglycemia when used alone</li>
+                        <li>Unique mechanism allows combination with all other classes</li>
+                    </ul>
+
+                    <h4>Important Monitoring</h4>
+                    <ul style="margin-left: 20px;">
+                        <li>Monitor renal function regularly</li>
+                        <li>Assess for genital infections</li>
+                        <li>Educate on DKA symptoms despite normal glucose</li>
+                        <li>Monitor blood pressure and volume status</li>
+                        <li>Hold before surgery (risk of euglycemic DKA)</li>
+                    </ul>
+                </div>
+
+                <!-- DAPAGLIFLOZIN -->
+                <div class="drug-item" style="cursor: pointer; border-left: 4px solid #16a085;" onclick="toggleDrugDetails('dapagliflozin')">
+                    <h4>DAPAGLIFLOZIN (SGLT2 Inhibitor)</h4>
+                    <p><small>Click to expand details</small></p>
+                </div>
+                <div id="dapagliflozin" class="drug-details">
+                    <h3>Dapagliflozin - Complete Information</h3>
+                    
+                    <div class="info-box">
+                        <strong>Drug Class:</strong> SGLT2 Inhibitor<br>
+                        <strong>Generic Name:</strong> Dapagliflozin<br>
+                        <strong>Brand Names:</strong> Forxiga, Xigduo
+                    </div>
+
+                    <h4>Mechanism of Action</h4>
+                    <ul style="margin-left: 20px;">
+                        <li>Inhibits SGLT2 in kidney proximal tubule</li>
+                        <li>Increases urinary glucose excretion</li>
+                        <li>Reduces blood glucose and improves glycemic control</li>
+                        <li>Weight loss through caloric loss in urine</li>
+                    </ul>
+
+                    <h4>Dosage</h4>
+                    <div class="info-box">
+                        <strong>Usual Dose:</strong> 5-10 mg once daily<br>
+                        <strong>Maximum Dose:</strong> 10 mg daily
+                    </div>
+
+                    <h4>Key Points</h4>
+                    <ul style="margin-left: 20px;">
+                        <li>No hypoglycemia risk when used alone</li>
+                        <li>Weight loss benefits</li>
+                        <li>Cardiovascular and renal protection</li>
+                        <li>Genital fungal infections possible</li>
+                        <li>Hold during acute illness to prevent euglycemic DKA</li>
+                    </ul>
+                </div>
+
+                <!-- ACARBOSE -->
+                <div class="drug-item" style="cursor: pointer; border-left: 4px solid #d35400;" onclick="toggleDrugDetails('acarbose')">
+                    <h4>ACARBOSE (Alpha-Glucosidase Inhibitor)</h4>
+                    <p><small>Click to expand details</small></p>
+                </div>
+                <div id="acarbose" class="drug-details">
+                    <h3>Acarbose - Complete Information</h3>
+                    
+                    <div class="info-box">
+                        <strong>Drug Class:</strong> Alpha-Glucosidase Inhibitor<br>
+                        <strong>Generic Name:</strong> Acarbose<br>
+                        <strong>Brand Names:</strong> Precose, Glucobay
+                    </div>
+
+                    <h4>Introduction</h4>
+                    <p>Acarbose is an oligosaccharide that slows digestion and absorption of carbohydrates, reducing postprandial glucose spikes.</p>
+
+                    <h4>Mechanism of Action</h4>
+                    <ul style="margin-left: 20px;">
+                        <li>Inhibits alpha-glucosidase enzymes in small intestine</li>
+                        <li>Delays carbohydrate hydrolysis and absorption</li>
+                        <li>Reduces postprandial (after-meal) glucose peaks</li>
+                        <li>Does NOT cause hypoglycemia when used alone</li>
+                    </ul>
+
+                    <h4>Dosage</h4>
+                    <div class="info-box">
+                        <strong>Initial Dose:</strong> 50 mg once or three times daily<br>
+                        <strong>Maximum Dose:</strong> 100-300 mg daily in divided doses<br>
+                        <strong>Timing:</strong> With first bite of main meals
+                    </div>
+
+                    <h4>Adverse Effects</h4>
+                    <ul style="margin-left: 20px;">
+                        <li><strong>Common:</strong> GI disturbances (flatulence, diarrhea, abdominal bloating, cramps)</li>
+                        <li><strong>Reason:</strong> Undigested carbohydrates reach colon, causing fermentation</li>
+                        <li><strong>Other:</strong> Elevated liver enzymes (rare), skin rash</li>
+                    </ul>
+
+                    <h4>Contraindications</h4>
+                    <ul style="margin-left: 20px;">
+                        <li>GI disease (inflammatory bowel disease, colonic ulceration)</li>
+                        <li>Severe renal impairment (eGFR < 30)</li>
+                        <li>GI obstruction or prepyloric pathology</li>
+                        <li>Pregnancy and lactation</li>
+                    </ul>
+
+                    <h4>Advantages</h4>
+                    <ul style="margin-left: 20px;">
+                        <li>No hypoglycemia risk alone</li>
+                        <li>Weight neutral</li>
+                        <li>May help prevent Type 2 DM in prediabetes</li>
+                        <li>Cardiovascular protective effects</li>
+                    </ul>
+                </div>
+
+                <!-- REPAGLINIDE -->
+                <div class="drug-item" style="cursor: pointer; border-left: 4px solid #c0392b;" onclick="toggleDrugDetails('repaglinide')">
+                    <h4>REPAGLINIDE (Meglitinide)</h4>
+                    <p><small>Click to expand details</small></p>
+                </div>
+                <div id="repaglinide" class="drug-details">
+                    <h3>Repaglinide - Complete Information</h3>
+                    
+                    <div class="info-box">
+                        <strong>Drug Class:</strong> Meglitinide (Phenylalanine Analogue)<br>
+                        <strong>Generic Name:</strong> Repaglinide<br>
+                        <strong>Brand Names:</strong> Novonorm, Prandin
+                    </div>
+
+                    <h4>Introduction</h4>
+                    <p>Repaglinide is a rapid-acting insulin secretagogue with short duration, useful for controlling postprandial glucose spikes.</p>
+
+                    <h4>Mechanism of Action</h4>
+                    <ul style="margin-left: 20px;">
+                        <li>KATP channel blocker (similar to sulfonylureas)</li>
+                        <li>Rapid onset - closes K+ channels quickly</li>
+                        <li>Short duration (3-4 hours) - reduces hypoglycemia risk</li>
+                        <li>Stimulates insulin secretion in glucose-dependent manner</li>
+                    </ul>
+
+                    <h4>Dosage</h4>
+                    <div class="info-box">
+                        <strong>Usual Dose:</strong> 0.5-1 mg three times daily<br>
+                        <strong>Maximum Dose:</strong> 16 mg daily in divided doses<br>
+                        <strong>Timing:</strong> 15-30 minutes before meals
+                    </div>
+
+                    <h4>Adverse Effects</h4>
+                    <ul style="margin-left: 20px;">
+                        <li><strong>Common:</strong> Hypoglycemia (lower risk than sulfonylureas), headache</li>
+                        <li><strong>Other:</strong> Weight gain, upper respiratory infection</li>
+                    </ul>
+
+                    <h4>Key Points</h4>
+                    <ul style="margin-left: 20px;">
+                        <li>Lower hypoglycemia risk than traditional sulfonylureas</li>
+                        <li>Short duration beneficial for flexible meal patterns</li>
+                        <li>Useful in patients skipping meals</li>
+                        <li>Take only before main meals</li>
+                        <li>Avoid if patient likely to skip meal (hypoglycemia risk)</li>
+                    </ul>
+                </div>
+
+                <!-- PIOGLITAZONE -->
+                <div class="drug-item" style="cursor: pointer; border-left: 4px solid #8e44ad;" onclick="toggleDrugDetails('pioglitazone')">
+                    <h4>PIOGLITAZONE (Thiazolidinedione)</h4>
+                    <p><small>Click to expand details</small></p>
+                </div>
+                <div id="pioglitazone" class="drug-details">
+                    <h3>Pioglitazone - Complete Information</h3>
+                    
+                    <div class="info-box">
+                        <strong>Drug Class:</strong> Thiazolidinedione (TZD)<br>
+                        <strong>Generic Name:</strong> Pioglitazone<br>
+                        <strong>Brand Names:</strong> Actos, Diabecon
+                    </div>
+
+                    <h4>Introduction</h4>
+                    <p>Pioglitazone is a PPAR-γ agonist that improves insulin sensitivity in muscle and adipose tissues.</p>
+
+                    <h4>Mechanism of Action</h4>
+                    <ul style="margin-left: 20px;">
+                        <li>Activates peroxisome proliferator-activated receptor gamma (PPAR-γ)</li>
+                        <li>Improves insulin sensitivity in peripheral tissues</li>
+                        <li>Increases glucose uptake in muscle and fat</li>
+                        <li>Does NOT stimulate insulin secretion</li>
+                    </ul>
+
+                    <h4>Dosage</h4>
+                    <div class="info-box">
+                        <strong>Initial Dose:</strong> 15-30 mg once daily<br>
+                        <strong>Maximum Dose:</strong> 45 mg daily
+                    </div>
+
+                    <h4>Adverse Effects</h4>
+                    <ul style="margin-left: 20px;">
+                        <li><strong>Common:</strong> Weight gain (due to fluid retention and lipogenesis), edema</li>
+                        <li><strong>Other:</strong> Anemia, upper respiratory infection, headache</li>
+                        <li><strong>Serious:</strong> Bladder cancer (controversial), heart failure (fluid retention)</li>
+                        <li><strong>Hepatotoxicity:</strong> Monitor liver function</li>
+                    </ul>
+
+                    <h4>Contraindications</h4>
+                    <ul style="margin-left: 20px;">
+                        <li>Type 1 diabetes</li>
+                        <li>DKA/HHS</li>
+                        <li>Heart failure (NYHA Class III/IV)</li>
+                        <li>Hepatic disease or cirrhosis</li>
+                        <li>Bladder cancer (relative)</li>
+                        <li>Pregnancy and lactation</li>
+                    </ul>
+
+                    <h4>Key Points</h4>
+                    <ul style="margin-left: 20px;">
+                        <li>No hypoglycemia risk when used alone</li>
+                        <li>Effective in reducing HbA1c</li>
+                        <li>Cardiovascular protective in some studies</li>
+                        <li>Monitor weight and fluid retention</li>
+                        <li>Requires hepatic function monitoring</li>
+                    </ul>
+                </div>
+
+                <!-- VILDAGLIPTIN -->
+                <div class="drug-item" style="cursor: pointer; border-left: 4px solid #2980b9;" onclick="toggleDrugDetails('vildagliptin')">
+                    <h4>VILDAGLIPTIN (DPP-4 Inhibitor)</h4>
+                    <p><small>Click to expand details</small></p>
+                </div>
+                <div id="vildagliptin" class="drug-details">
+                    <h3>Vildagliptin - Complete Information</h3>
+                    
+                    <div class="info-box">
+                        <strong>Drug Class:</strong> DPP-4 Inhibitor<br>
+                        <strong>Generic Name:</strong> Vildagliptin<br>
+                        <strong>Brand Names:</strong> Galvus, Eucreas
+                    </div>
+
+                    <h4>Mechanism of Action</h4>
+                    <ul style="margin-left: 20px;">
+                        <li>Potent DPP-4 inhibitor</li>
+                        <li>Increases GLP-1 and GIP levels</li>
+                        <li>Glucose-dependent insulin secretion</li>
+                        <li>Inhibits glucagon in high glucose states</li>
+                    </ul>
+
+                    <h4>Dosage</h4>
+                    <div class="info-box">
+                        <strong>Usual Dose:</strong> 50 mg twice daily<br>
+                        <strong>Timing:</strong> With meals
+                    </div>
+
+                    <h4>Key Points</h4>
+                    <ul style="margin-left: 20px;">
+                        <li>No hypoglycemia risk when used alone</li>
+                        <li>Weight neutral</li>
+                        <li>Twice daily dosing (vs. once daily for Sitagliptin)</li>
+                        <li>Monitor for hepatic adverse effects</li>
+                        <li>Generally well-tolerated</li>
+                    </ul>
+                </div>
+
+                <!-- PRAMLINTIDE -->
+                <div class="drug-item" style="cursor: pointer; border-left: 4px solid #16a085;" onclick="toggleDrugDetails('pramlintide')">
+                    <h4>PRAMLINTIDE (Amylin Analogue)</h4>
+                    <p><small>Click to expand details</small></p>
+                </div>
+                <div id="pramlintide" class="drug-details">
+                    <h3>Pramlintide - Complete Information</h3>
+                    
+                    <div class="info-box">
+                        <strong>Drug Class:</strong> Amylin Analogue<br>
+                        <strong>Generic Name:</strong> Pramlintide<br>
+                        <strong>Brand Names:</strong> Symlin
+                    </div>
+
+                    <h4>Introduction</h4>
+                    <p>Pramlintide is a synthetic analogue of amylin, a hormone co-secreted with insulin by pancreatic beta cells.</p>
+
+                    <h4>Mechanism of Action</h4>
+                    <ul style="margin-left: 20px;">
+                        <li>Mimics amylin hormone function</li>
+                        <li>Slows gastric emptying (delays nutrient absorption)</li>
+                        <li>Reduces postprandial glucose spikes</li>
+                        <li>Suppresses glucagon secretion</li>
+                        <li>Promotes satiety (increases fullness)</li>
+                    </ul>
+
+                    <h4>Dosage</h4>
+                    <div class="info-box">
+                        <strong>Route:</strong> Subcutaneous injection<br>
+                        <strong>Initial Dose:</strong> 15-30 mcg before meals<br>
+                        <strong>Maintenance:</strong> 30-60 mcg before meals<br>
+                        <strong>Timing:</strong> Immediately before main meals
+                    </div>
+
+                    <h4>Adverse Effects</h4>
+                    <ul style="margin-left: 20px;">
+                        <li><strong>Common:</strong> Nausea (can be severe initially), vomiting, anorexia</li>
+                        <li><strong>Other:</strong> Hypoglycemia (often severe), injection site reactions</li>
+                    </ul>
+
+                    <h4>Contraindications</h4>
+                    <ul style="margin-left: 20px;">
+                        <li>Gastroparesis</li>
+                        <li>HbA1c > 9%</li>
+                        <li>Recurrent hypoglycemia</li>
+                        <li>Hypoglycemia unawareness</li>
+                    </ul>
+
+                    <h4>Key Points</h4>
+                    <ul style="margin-left: 20px;">
+                        <li>Used in Type 1 and Type 2 DM (usually with insulin)</li>
+                        <li>Requires insulin dose reduction (hypoglycemia risk)</li>
+                        <li>Limited use due to GI side effects and hypoglycemia risk</li>
+                        <li>Nausea usually improves with time</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- ADVERSE EFFECTS SECTION -->
+        <div id="adverseEffects" class="section">
+            <div class="section-content">
+                <h2>Adverse Effects Comparison Table</h2>
+                <p style="margin-bottom: 20px; color: #555;">
+                    This table provides a comprehensive comparison of adverse effects across different anti-diabetic drugs. 
+                    Understanding these differences is crucial for safe prescribing and patient counseling.
+                </p>
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Drug / Class</th>
+                            <th>Common Side Effects</th>
+                            <th>Serious Effects</th>
+                            <th>Hypoglycemia Risk</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Metformin</strong> (Biguanide)</td>
+                            <td>GI upset, nausea, diarrhea, metallic taste, anorexia</td>
+                            <td>Lactic acidosis (rare), B12 deficiency</td>
+                            <td>None (when used alone)</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Glibenclamide</strong> (Sulfonylurea)</td>
+                            <td>Weight gain, nausea, vomiting</td>
+                            <td>Hypoglycemia (severe risk), SIADH, photosensitivity</td>
+                            <td><span class="highlight">VERY HIGH</span></td>
+                        </tr>
+                        <tr>
+                            <td><strong>Glimepiride</strong> (Sulfonylurea)</td>
+                            <td>Weight gain, mild nausea</td>
+                            <td>Hypoglycemia (lower risk), hepatotoxicity (rare)</td>
+                            <td><span class="highlight">Moderate</span></td>
+                        </tr>
+                        <tr>
+                            <td><strong>Repaglinide</strong> (Meglitinide)</td>
+                            <td>Weight gain, headache</td>
+                            <td>Hypoglycemia (lower than SUs)</td>
+                            <td><span class="highlight">Mild-Moderate</span></td>
+                        </tr>
+                        <tr>
+                            <td><strong>Insulin</strong> (Hormone)</td>
+                            <td>Weight gain, injection site reactions, edema</td>
+                            <td>Hypoglycemia (severe risk), lipodystrophy, allergic reactions</td>
+                            <td><span class="highlight">VERY HIGH</span></td>
+                        </tr>
+                        <tr>
+                            <td><strong>Sitagliptin</strong> (DPP-4)</td>
+                            <td>Upper respiratory infection, headache</td>
+                            <td>Pancreatitis (rare), severe hypersensitivity</td>
+                            <td>None (when used alone)</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Vildagliptin</strong> (DPP-4)</td>
+                            <td>Headache, nasopharyngitis</td>
+                            <td>Hepatotoxicity (rare), pancreatitis</td>
+                            <td>None (when used alone)</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Pioglitazone</strong> (TZD)</td>
+                            <td>Weight gain, edema, anemia</td>
+                            <td>Heart failure, bladder cancer (controversial)</td>
+                            <td>None (when used alone)</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Empagliflozin</strong> (SGLT2)</td>
+                            <td>Genital fungal infections, UTIs, polyuria</td>
+                            <td>Euglycemic DKA, acute kidney injury, volume depletion</td>
+                            <td>None (when used alone)</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Dapagliflozin</strong> (SGLT2)</td>
+                            <td>Genital infections, UTIs, polyuria</td>
+                            <td>Euglycemic DKA, acute kidney injury</td>
+                            <td>None (when used alone)</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Acarbose</strong> (Alpha-Glucosidase)</td>
+                            <td>Flatulence, bloating, diarrhea, cramps</td>
+                            <td>Hepatotoxicity (rare), intestinal obstruction</td>
+                            <td>None (when used alone)</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Pramlintide</strong> (Amylin)</td>
+                            <td>Nausea, vomiting, anorexia, injection site reactions</td>
+                            <td>Severe hypoglycemia, gastroparesis</td>
+                            <td><span class="highlight">HIGH</span> (with insulin)</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h3>Key Adverse Effect Categories</h3>
+
+                <div class="comparison-cards">
+                    <div class="comparison-card">
+                        <h3>🚨 Hypoglycemia Risk</h3>
+                        <p><strong>Highest Risk:</strong></p>
+                        <ul style="margin: 10px 0 0 20px;">
+                            <li>Insulin</li>
+                            <li>Glibenclamide</li>
+                            <li>Glimepiride</li>
+                        </ul>
+                        <p style="margin-top: 10px;"><strong>No Risk (alone):</strong></p>
+                        <ul style="margin: 10px 0 0 20px;">
+                            <li>Metformin</li>
+                            <li>Sitagliptin</li>
+                            <li>Empagliflozin</li>
+                        </ul>
+                    </div>
+
+                    <div class="comparison-card">
+                        <h3>⚖️ Weight Effects</h3>
+                        <p><strong>Weight Gain:</strong></p>
+                        <ul style="margin: 10px 0 0 20px;">
+                            <li>Insulin (significant)</li>
+                            <li>Glibenclamide</li>
+                            <li>Glimepiride</li>
+                        </ul>
+                        <p style="margin-top: 10px;"><strong>Weight Neutral:</strong></p>
+                        <ul style="margin: 10px 0 0 20px;">
+                            <li>Sitagliptin</li>
+                            <li>Metformin (neutral/loss)</li>
+                        </ul>
+                        <p style="margin-top: 10px;"><strong>Weight Loss:</strong></p>
+                        <ul style="margin: 10px 0 0 20px;">
+                            <li>Empagliflozin</li>
+                        </ul>
+                    </div>
+
+                    <div class="comparison-card">
+                        <h3>💊 GI Disturbances</h3>
+                        <p><strong>Common GI Issues:</strong></p>
+                        <ul style="margin: 10px 0 0 20px;">
+                            <li>Metformin (most common)</li>
+                            <li>Glibenclamide</li>
+                            <li>Glimepiride</li>
+                        </ul>
+                        <p style="margin-top: 10px;"><strong>Minimal GI Effect:</strong></p>
+                        <ul style="margin: 10px 0 0 20px;">
+                            <li>Insulin</li>
+                            <li>Sitagliptin</li>
+                            <li>Empagliflozin</li>
+                        </ul>
+                    </div>
+
+                    <div class="comparison-card">
+                        <h3>🔍 Serious Complications</h3>
+                        <p><strong>Life-threatening Effects:</strong></p>
+                        <ul style="margin: 10px 0 0 20px;">
+                            <li><strong>Insulin:</strong> Severe hypoglycemia</li>
+                            <li><strong>Metformin:</strong> Lactic acidosis</li>
+                            <li><strong>Empagliflozin:</strong> Euglycemic DKA</li>
+                            <li><strong>Sitagliptin:</strong> Pancreatitis (rare)</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <h3>Special Considerations</h3>
+                <div class="info-box">
+                    <strong>Lactic Acidosis (Metformin):</strong> Risk increased in renal impairment, sepsis, contrast administration, and excessive alcohol use. Symptoms include: muscle pain, breathing difficulty, unusual fatigue.
+                </div>
+
+                <div class="info-box" style="margin-top: 15px;">
+                    <strong>Euglycemic DKA (SGLT2 Inhibitors):</strong> Life-threatening condition that can occur even with normal blood glucose. Symptoms include: nausea, vomiting, abdominal pain, rapid breathing. STOP immediately if suspected.
+                </div>
+
+                <div class="info-box" style="margin-top: 15px;">
+                    <strong>Genital Infections (SGLT2 Inhibitors):</strong> More common in women. Usually responsive to antifungal agents but may be recurrent. Educate on hygiene practices.
+                </div>
+            </div>
+        </div>
+
+        <!-- CONTRAINDICATIONS SECTION -->
+        <div id="contraindications" class="section">
+            <div class="section-content">
+                <h2>Contraindications Reference Table</h2>
+                <p style="margin-bottom: 20px; color: #555;">
+                    This section provides important contraindications for each antidiabetic drug. 
+                    Always review before prescribing to avoid adverse drug events.
+                </p>
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Drug</th>
+                            <th>Absolute Contraindications</th>
+                            <th>Relative Contraindications</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Metformin</strong></td>
+                            <td>
+                                • eGFR < 30 mL/min<br>
+                                • Hepatic disease<br>
+                                • Lactic acidosis history<br>
+                                • Acute severe illness
+                            </td>
+                            <td>
+                                • Age > 80 years<br>
+                                • Moderate renal impairment<br>
+                                • Pregnancy (especially 1st trimester)<br>
+                                • Excessive alcohol use
+                            </td>
+                        </tr>
+                        <tr>
+                            <td><strong>Glibenclamide</strong></td>
+                            <td>
+                                • Type 1 diabetes<br>
+                                • DKA/HHS<br>
+                                • Sulfonamide allergy<br>
+                                • Severe hepatic/renal impairment
+                            </td>
+                            <td>
+                                • Elderly patients (hypoglycemia risk)<br>
+                                • Renal impairment (G3-G4)<br>
+                                • Pregnancy and lactation<br>
+                                • Infections/trauma (may worsen control)
+                            </td>
+                        </tr>
+                        <tr>
+                            <td><strong>Glimepiride</strong></td>
+                            <td>
+                                • Type 1 diabetes<br>
+                                • DKA/HHS<br>
+                                • Sulfonamide allergy<br>
+                                • Acute illness requiring hospitalization
+                            </td>
+                            <td>
+                                • Severe renal impairment<br>
+                                • Hepatic impairment<br>
+                                • Pregnancy and lactation<br>
+                                • Adrenal/pituitary insufficiency
+                            </td>
+                        </tr>
+                        <tr>
+                            <td><strong>Insulin</strong></td>
+                            <td>
+                                • Active hypoglycemia<br>
+                                • Insulin allergy (rare)
+                            </td>
+                            <td>
+                                • Hypoglycemia unawareness<br>
+                                • Recurrent hypoglycemia<br>
+                                • Driving/hazardous work<br>
+                                • Advanced renal disease (dosage adjustment needed)
+                            </td>
+                        </tr>
+                        <tr>
+                            <td><strong>Sitagliptin</strong></td>
+                            <td>
+                                • Type 1 diabetes (monotherapy)<br>
+                                • DKA/HHS<br>
+                                • Personal history of pancreatitis<br>
+                                • Drug allergy
+                            </td>
+                            <td>
+                                • Severe renal impairment (dose adjust)<br>
+                                • GI disease predisposing to pancreatitis<br>
+                                • Pregnancy and lactation<br>
+                                • Family history of medullary thyroid cancer
+                            </td>
+                        </tr>
+                        <tr>
+                            <td><strong>Empagliflozin</strong></td>
+                            <td>
+                                • Type 1 diabetes<br>
+                                • DKA/HHS<br>
+                                • eGFR < 20 mL/min<br>
+                                • Dialysis<br>
+                                • Drug allergy
+                            </td>
+                            <td>
+                                • Moderate renal impairment (G3b)<br>
+                                • Recurrent UTIs<br>
+                                • Genital infections history<br>
+                                • Pregnancy and lactation<br>
+                                • History of amputation
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h3>Special Patient Populations</h3>
+
+                <div class="info-box">
+                    <strong>🤰 Pregnancy:</strong> Most antidiabetic drugs are relatively contraindicated in pregnancy. <span class="highlight">Insulin</span> is the drug of choice. Metformin may be considered in some cases. SGLT2 inhibitors and sulfonylureas should be avoided. DPP-4 inhibitors have limited data.
+                </div>
+
+                <div class="info-box" style="margin-top: 15px;">
+                    <strong>👴 Elderly Patients:</strong> Avoid sulfonylureas and insulin due to hypoglycemia risk. Prefer metformin (if renal function adequate), sitagliptin, or SGLT2 inhibitors (with caution). Monitor renal function closely.
+                </div>
+
+                <div class="info-box" style="margin-top: 15px;">
+                    <strong>🫘 Renal Impairment:</strong> Metformin is contraindicated with eGFR < 30. Insulin requires dose adjustment. Most others need dose reduction. SGLT2 inhibitors contraindicated with eGFR < 20. Always check renal function before prescribing.
+                </div>
+
+                <div class="info-box" style="margin-top: 15px;">
+                    <strong>🍺 Alcohol Use:</strong> Caution with metformin (lactic acidosis risk). Sulfonylureas and insulin increase hypoglycemia risk with alcohol. Educate patients on safe limits.
+                </div>
+
+                <div class="info-box" style="margin-top: 15px;">
+                    <strong>🏥 Acute Illness:</strong> Hold antidiabetic drugs during severe infection, surgery, or trauma. Use insulin if needed. Resume after stabilization. Metformin hold during contrast studies to prevent lactic acidosis.
+                </div>
+            </div>
+        </div>
+
+        <!-- CASE STUDIES SECTION -->
+        <div id="caseStudies" class="section">
+            <div class="section-content">
+                <h2>Case Studies for Learning</h2>
+                <p style="margin-bottom: 20px; color: #555;">
+                    Real-world scenarios to understand drug selection, interactions, and adverse effects in clinical practice.
+                </p>
+
+                <!-- CASE 1 -->
+                <div class="case-study">
+                    <h3>Case Study 1: Metformin Overdose and Lactic Acidosis</h3>
+                    
+                    <div class="case-study-section">
+                        <span class="case-study-label">Patient Details:</span>
+                        <p>
+                            Mr. Ahmed, 62 years old, Type 2 diabetes patient on Metformin 2000 mg/day for 5 years. 
+                            History of moderate chronic kidney disease (eGFR 35 mL/min). Recently visited a private clinic for unrelated issues.
+                        </p>
+                    </div>
+
+                    <div class="case-study-section">
+                        <span class="case-study-label">Drug Used:</span>
+                        <p>Metformin - patient continued at same dose despite declining renal function</p>
+                    </div>
+
+                    <div class="case-study-section">
+                        <span class="case-study-label">Problem Occurred:</span>
+                        <p>
+                            Patient presented to ER with severe muscle pain, shortness of breath, nausea, and fatigue. 
+                            Blood tests showed: pH 7.2 (severe acidosis), lactate 8.5 mmol/L (normal < 2), 
+                            glucose 180 mg/dL, renal function worsened (eGFR 22 mL/min)
+                        </p>
+                    </div>
+
+                    <div class="case-study-section">
+                        <span class="case-study-label">Why Did This Happen?</span>
+                        <p>
+                            <strong>Root Cause Analysis:</strong>
+                        </p>
+                        <ul style="margin: 10px 0 0 20px;">
+                            <li>Metformin accumulates in renal impairment (not metabolized, eliminated unchanged in urine)</li>
+                            <li>With eGFR < 30 mL/min, accumulation reaches toxic levels</li>
+                            <li>Accumulated metformin increases lactate production</li>
+                            <li>Impaired renal clearance of lactate worsens acidosis</li>
+                            <li>Lack of dose adjustment was critical error</li>
+                            <li>Patient did not receive counseling on worsening symptoms</li>
+                        </ul>
+                    </div>
+
+                    <div class="case-study-section">
+                        <span class="case-study-label">Conclusion (Learning Points):</span>
+                        <p>
+                            <strong>✓ Always monitor renal function in patients on Metformin</strong><br>
+                            <strong>✓ Discontinue if eGFR drops below 30 mL/min</strong><br>
+                            <strong>✓ Consider alternative agents in renal impairment (e.g., Sitagliptin with dose adjustment)</strong><br>
+                            <strong>✓ Patient education on lactic acidosis symptoms is crucial</strong><br>
+                            <strong>✓ Coordinate care between providers to catch dose adjustment needs</strong>
+                        </p>
+                    </div>
+                </div>
+
+                <!-- CASE 2 -->
+                <div class="case-study">
+                    <h3>Case Study 2: Glibenclamide-Induced Severe Hypoglycemia in Elderly Patient</h3>
+                    
+                    <div class="case-study-section">
+                        <span class="case-study-label">Patient Details:</span>
+                        <p>
+                            Mrs. Fatima, 78 years old, Type 2 diabetes for 10 years. Lives alone, has poor dietary habits, 
+                            history of falls. Recently prescribed Glibenclamide 10 mg daily by a primary care physician. 
+                            HbA1c was 8.5% (aiming for < 7%).
+                        </p>
+                    </div>
+
+                    <div class="case-study-section">
+                        <span class="case-study-label">Drug Used:</span>
+                        <p>Glibenclamide 10 mg once daily (inappropriate for elderly patient)</p>
+                    </div>
+
+                    <div class="case-study-section">
+                        <span class="case-study-label">Problem Occurred:</span>
+                        <p>
+                            Neighbor found Mrs. Fatima confused and sweating profusely. EMS called. 
+                            Glucose reading: 35 mg/dL. Patient required IV dextrose and hospitalization. 
+                            During hospitalization, she fell (attributed to hypoglycemia), sustaining a hip fracture.
+                        </p>
+                    </div>
+
+                    <div class="case-study-section">
+                        <span class="case-study-label">Why Did This Happen?</span>
+                        <p>
+                            <strong>Root Cause Analysis:</strong>
+                        </p>
+                        <ul style="margin: 10px 0 0 20px;">
+                            <li>Glibenclamide is glucose-independent - stimulates insulin regardless of blood glucose</li>
+                            <li>Prolonged duration (16-24 hours) increases hypoglycemia risk</li>
+                            <li>Elderly patients have reduced hypoglycemia awareness</li>
+                            <li>Living alone meant no one to help recognize or manage hypoglycemia</li>
+                            <li>Irregular eating patterns with high glucose-lowering medication = recipe for hypoglycemia</li>
+                            <li>Higher starting dose inappropriate for elderly (recommend starting at 2.5-5 mg)</li>
+                            <li>No patient education on hypoglycemia recognition and treatment</li>
+                        </ul>
+                    </div>
+
+                    <div class="case-study-section">
+                        <span class="case-study-label">Conclusion (Learning Points):</span>
+                        <p>
+                            <strong>✓ Avoid sulfonylureas in elderly patients (high hypoglycemia risk)</strong><br>
+                            <strong>✓ Consider target HbA1c 7-8% in elderly to avoid over-treatment</strong><br>
+                            <strong>✓ Use alternatives: Sitagliptin, Metformin (if renal OK), SGLT2 inhibitors</strong><br>
+                            <strong>✓ Assess living situation and ability to manage medication adverse effects</strong><br>
+                            <strong>✓ Provide comprehensive hypoglycemia education to patient AND caregiver</strong><br>
+                            <strong>✓ Glibenclamide should generally be avoided; use Glimepiride if sulfonylurea needed</strong>
+                        </p>
+                    </div>
+                </div>
+
+                <!-- CASE 3 -->
+                <div class="case-study">
+                    <h3>Case Study 3: Euglycemic DKA with SGLT2 Inhibitor</h3>
+                    
+                    <div class="case-study-section">
+                        <span class="case-study-label">Patient Details:</span>
+                        <p>
+                            Mr. Ravi, 55 years old, Type 2 diabetes, hypertension. Recently started on 
+                            Empagliflozin 10 mg daily for better cardiovascular outcomes. Blood glucose usually well controlled (FBS 120-140 mg/dL).
+                        </p>
+                    </div>
+
+                    <div class="case-study-section">
+                        <span class="case-study-label">Drug Used:</span>
+                        <p>Empagliflozin - novel SGLT2 inhibitor mechanism</p>
+                    </div>
+
+                    <div class="case-study-section">
+                        <span class="case-study-label">Problem Occurred:</span>
+                        <p>
+                            Mr. Ravi developed viral gastroenteritis. Despite blood glucose readings of 180-200 mg/dL 
+                            (not alarming), he presented to hospital with severe nausea, vomiting, abdominal pain, 
+                            and rapid breathing. Arterial blood gas showed: pH 7.15 (severe acidosis), 
+                            bicarbonate 10 mEq/L, lactate normal, **glucose 140 mg/dL**. Diagnosis: DKA despite near-normal glucose.
+                        </p>
+                    </div>
+
+                    <div class="case-study-section">
+                        <span class="case-study-label">Why Did This Happen?</span>
+                        <p>
+                            <strong>Root Cause Analysis (Euglycemic DKA Mechanism):</strong>
+                        </p>
+                        <ul style="margin: 10px 0 0 20px;">
+                            <li>SGLT2 inhibitors cause increased urinary glucose excretion (glucosuria)</li>
+                            <li>This lowers blood glucose, which usually prevents DKA</li>
+                            <li>BUT the metabolic derangement (from infection/illness) still occurs</li>
+                            <li>Ketone body production is NOT suppressed by mild hyperglycemia with SGLT2i use</li>
+                            <li>Blood glucose stays <200 mg/dL (euglycemic) while severe ketosis develops</li>
+                            <li>Classic DKA signs present (nausea, vomiting, rapid breathing) but glucose misleadingly low</li>
+                            <li>Patients/providers may not suspect DKA with "normal" glucose levels</li>
+                            <li>Empagliflozin was NOT held during acute illness (should be held)</li>
+                        </ul>
+                    </div>
+
+                    <div class="case-study-section">
+                        <span class="case-study-label">Conclusion (Learning Points):</span>
+                        <p>
+                            <strong>✓ HOLD SGLT2 inhibitors during acute illness, surgery, or trauma</strong><br>
+                            <strong>✓ Educate patients on DKA symptoms (nausea, vomiting, abdominal pain, shortness of breath)</strong><br>
+                            <strong>✓ Consider euglycemic DKA even with normal/near-normal glucose on SGLT2 inhibitors</strong><br>
+                            <strong>✓ Check serum/urine ketones, venous blood gas if DKA symptoms present</strong><br>
+                            <strong>✓ Resume SGLT2 inhibitors only after full recovery and medical clearance</strong><br>
+                            <strong>✓ SGLT2 inhibitors are contraindicated in Type 1 diabetes (DKA risk too high)</strong>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- REVISION SECTION -->
+        <div id="revision" class="section">
+            <div class="section-content">
+                <h2>Revision: Quick Summary for Exam Preparation</h2>
+                <p style="margin-bottom: 20px; color: #555;">
+                    One-page quick reference for all major antidiabetic drugs. Use this before exams to refresh key points.
+                </p>
+
+                <div class="revision-grid">
+                    <div class="revision-card">
+                        <h3>METFORMIN 🔍</h3>
+                        <p><strong>Class:</strong> Biguanide</p>
+                        <p><strong>MOA:</strong> Reduces hepatic glucose production, improves insulin sensitivity</p>
+                        <p><strong>Dose:</strong> 1500-2000 mg/day</p>
+                        <p><strong>Key Points:</strong></p>
+                        <ul>
+                            <li>First-line agent</li>
+                            <li>NO hypoglycemia risk alone</li>
+                            <li>Weight neutral/loss</li>
+                            <li>GI side effects common</li>
+                            <li>Contraindicated: eGFR < 30, hepatic disease</li>
+                            <li>Monitor B12 levels</li>
+                        </ul>
+                    </div>
+
+                    <div class="revision-card">
+                        <h3>GLIBENCLAMIDE 💉</h3>
+                        <p><strong>Class:</strong> Sulfonylurea (1st gen)</p>
+                        <p><strong>MOA:</strong> Stimulates beta cell insulin secretion (K+ channel blocker)</p>
+                        <p><strong>Dose:</strong> 5-20 mg/day</p>
+                        <p><strong>Key Points:</strong></p>
+                        <ul>
+                            <li>VERY HIGH hypoglycemia risk</li>
+                            <li>Weight gain</li>
+                            <li>Long duration (16-24 hrs)</li>
+                            <li><strong>AVOID in elderly</strong></li>
+                            <li>Glucose-independent (high risk)</li>
+                            <li>Monitor for SIADH</li>
+                        </ul>
+                    </div>
+
+                    <div class="revision-card">
+                        <h3>GLIMEPIRIDE 💊</h3>
+                        <p><strong>Class:</strong> Sulfonylurea (3rd gen)</p>
+                        <p><strong>MOA:</strong> Stimulates insulin + extrapancreatic effects</p>
+                        <p><strong>Dose:</strong> 1-4 mg once daily</p>
+                        <p><strong>Key Points:</strong></p>
+                        <ul>
+                            <li>Safer than Glibenclamide</li>
+                            <li>Moderate hypoglycemia risk</li>
+                            <li>Once-daily dosing</li>
+                            <li>Weight gain (less than older sulfonylureas)</li>
+                            <li>Avoid in Type 1 diabetes</li>
+                            <li>Better for elderly than Glibenclamide</li>
+                        </ul>
+                    </div>
+
+                    <div class="revision-card">
+                        <h3>INSULIN 🩸</h3>
+                        <p><strong>Class:</strong> Hormone replacement</p>
+                        <p><strong>MOA:</strong> Glucose uptake ↑, glucose production ↓</p>
+                        <p><strong>Types:</strong> Rapid, short, intermediate, long-acting</p>
+                        <p><strong>Key Points:</strong></p>
+                        <ul>
+                            <li>Essential in Type 1 DM</li>
+                            <li><strong>VERY HIGH hypoglycemia risk</strong></li>
+                            <li>Weight gain significant</li>
+                            <li>Lipodystrophy at injection sites</li>
+                            <li>Requires patient education</li>
+                            <li>Dose highly individualized</li>
+                        </ul>
+                    </div>
+
+                    <div class="revision-card">
+                        <h3>SITAGLIPTIN 🧬</h3>
+                        <p><strong>Class:</strong> DPP-4 Inhibitor</p>
+                        <p><strong>MOA:</strong> Inhibits DPP-4, increases GLP-1/GIP (incretins)</p>
+                        <p><strong>Dose:</strong> 100 mg once daily</p>
+                        <p><strong>Key Points:</strong></p>
+                        <ul>
+                            <li>Glucose-dependent action</li>
+                            <li>NO hypoglycemia alone</li>
+                            <li>Weight neutral</li>
+                            <li>Oral, once-daily</li>
+                            <li>Adjust dose in renal impairment</li>
+                            <li>Monitor for pancreatitis</li>
+                        </ul>
+                    </div>
+
+                    <div class="revision-card">
+                        <h3>EMPAGLIFLOZIN 🚽</h3>
+                        <p><strong>Class:</strong> SGLT2 Inhibitor</p>
+                        <p><strong>MOA:</strong> Inhibits renal glucose reabsorption (SGLT2 blocking)</p>
+                        <p><strong>Dose:</strong> 10-25 mg once daily</p>
+                        <p><strong>Key Points:</strong></p>
+                        <ul>
+                            <li>Novel mechanism (renal)</li>
+                            <li>NO hypoglycemia alone</li>
+                            <li>Weight loss</li>
+                            <li>Cardio-renal protection</li>
+                            <li>Genital fungal infections</li>
+                            <li><strong>HOLD in acute illness (euglycemic DKA risk)</strong></li>
+                        </ul>
+                    </div>
+
+                    <div class="revision-card">
+                        <h3>REPAGLINIDE ⚡</h3>
+                        <p><strong>Class:</strong> Meglitinide</p>
+                        <p><strong>MOA:</strong> Rapid-acting KATP channel blocker</p>
+                        <p><strong>Dose:</strong> 0.5-1 mg before meals (3x daily)</p>
+                        <p><strong>Key Points:</strong></p>
+                        <ul>
+                            <li>Short duration (3-4 hrs)</li>
+                            <li>Mild-moderate hypoglycemia risk</li>
+                            <li>Weight gain</li>
+                            <li>Take only before meals</li>
+                            <li>Good for postprandial glucose</li>
+                        </ul>
+                    </div>
+
+                    <div class="revision-card">
+                        <h3>PIOGLITAZONE 🎯</h3>
+                        <p><strong>Class:</strong> Thiazolidinedione</p>
+                        <p><strong>MOA:</strong> PPAR-γ activator, improves insulin sensitivity</p>
+                        <p><strong>Dose:</strong> 15-45 mg once daily</p>
+                        <p><strong>Key Points:</strong></p>
+                        <ul>
+                            <li>NO hypoglycemia alone</li>
+                            <li>Significant weight gain (edema)</li>
+                            <li>Monitor liver function</li>
+                            <li>Monitor for heart failure</li>
+                            <li>Avoid in NYHA Class III/IV HF</li>
+                        </ul>
+                    </div>
+
+                    <div class="revision-card">
+                        <h3>ACARBOSE 🍽️</h3>
+                        <p><strong>Class:</strong> Alpha-Glucosidase Inhibitor</p>
+                        <p><strong>MOA:</strong> Slows carbohydrate absorption</p>
+                        <p><strong>Dose:</strong> 50-100 mg 3x daily before meals</p>
+                        <p><strong>Key Points:</strong></p>
+                        <ul>
+                            <li>NO hypoglycemia alone</li>
+                            <li>Weight neutral</li>
+                            <li>GI disturbances (flatulence, diarrhea)</li>
+                            <li>Good for postprandial glucose</li>
+                            <li>Avoid in severe renal impairment</li>
+                        </ul>
+                    </div>
+
+                    <div class="revision-card">
+                        <h3>VILDAGLIPTIN 🧬</h3>
+                        <p><strong>Class:</strong> DPP-4 Inhibitor</p>
+                        <p><strong>MOA:</strong> Inhibits DPP-4, increases incretin levels</p>
+                        <p><strong>Dose:</strong> 50 mg twice daily</p>
+                        <p><strong>Key Points:</strong></p>
+                        <ul>
+                            <li>Glucose-dependent action</li>
+                            <li>NO hypoglycemia alone</li>
+                            <li>Weight neutral</li>
+                            <li>Twice daily (vs Sitagliptin once daily)</li>
+                            <li>Monitor liver function</li>
+                        </ul>
+                    </div>
+
+                    <div class="revision-card">
+                        <h3>DAPAGLIFLOZIN 💊</h3>
+                        <p><strong>Class:</strong> SGLT2 Inhibitor</p>
+                        <p><strong>MOA:</strong> Inhibits renal glucose reabsorption</p>
+                        <p><strong>Dose:</strong> 5-10 mg once daily</p>
+                        <p><strong>Key Points:</strong></p>
+                        <ul>
+                            <li>NO hypoglycemia alone</li>
+                            <li>Weight loss</li>
+                            <li>Cardio-renal protection</li>
+                            <li>Genital fungal infections</li>
+                            <li>Euglycemic DKA risk</li>
+                        </ul>
+                    </div>
+
+                    <div class="revision-card">
+                        <h3>PRAMLINTIDE 💉</h3>
+                        <p><strong>Class:</strong> Amylin Analogue</p>
+                        <p><strong>MOA:</strong> Mimics amylin, slows gastric emptying</p>
+                        <p><strong>Dose:</strong> 30-60 mcg SC before meals</p>
+                        <p><strong>Key Points:</strong></p>
+                        <ul>
+                            <li>Used with insulin/oral agents</li>
+                            <li>Severe nausea common initially</li>
+                            <li>HIGH hypoglycemia risk</li>
+                            <li>Requires insulin dose reduction</li>
+                            <li>Limited use due to side effects</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <h3>Comparison Summary</h3>
+                <div class="table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Feature</th>
+                                <th>Metformin</th>
+                                <th>Glibenclamide</th>
+                                <th>Glimepiride</th>
+                                <th>Repaglinide</th>
+                                <th>Insulin</th>
+                                <th>Sitagliptin</th>
+                                <th>Pioglitazone</th>
+                                <th>Empagliflozin</th>
+                                <th>Acarbose</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>Efficacy (HbA1c reduction)</strong></td>
+                                <td>Good (1-2%)</td>
+                                <td>Very Good (2-3%)</td>
+                                <td>Very Good (2-3%)</td>
+                                <td>Good (1-2%)</td>
+                                <td>Excellent (3-4%)</td>
+                                <td>Good (1-1.5%)</td>
+                                <td>Good (1-2%)</td>
+                                <td>Good (1-2%)</td>
+                                <td>Modest (0.5-1%)</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Hypoglycemia Risk</strong></td>
+                                <td>None</td>
+                                <td>VERY HIGH</td>
+                                <td>Moderate</td>
+                                <td>Mild-Mod</td>
+                                <td>VERY HIGH</td>
+                                <td>None</td>
+                                <td>None</td>
+                                <td>None</td>
+                                <td>None</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Weight Effect</strong></td>
+                                <td>Neutral/Loss</td>
+                                <td>Gain</td>
+                                <td>Gain</td>
+                                <td>Gain</td>
+                                <td>Gain</td>
+                                <td>Neutral</td>
+                                <td>Gain</td>
+                                <td>Loss</td>
+                                <td>Neutral</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Dosing</strong></td>
+                                <td>2-3x daily</td>
+                                <td>1-2x daily</td>
+                                <td>Once daily</td>
+                                <td>3x daily</td>
+                                <td>1-4x daily</td>
+                                <td>Once daily</td>
+                                <td>Once daily</td>
+                                <td>Once daily</td>
+                                <td>3x daily</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Elderly Friendly</strong></td>
+                                <td>Yes</td>
+                                <td>NO</td>
+                                <td>Better</td>
+                                <td>Caution</td>
+                                <td>Caution</td>
+                                <td>Yes</td>
+                                <td>Yes</td>
+                                <td>Yes</td>
+                                <td>Yes</td>
+                            </tr>
+                            <tr>
+                                <td><strong>GI Side Effects</strong></td>
+                                <td>Common</td>
+                                <td>Mild</td>
+                                <td>Mild</td>
+                                <td>Minimal</td>
+                                <td>Minimal</td>
+                                <td>Minimal</td>
+                                <td>Minimal</td>
+                                <td>Minimal</td>
+                                <td>COMMON</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Renal Impairment (eGFR < 30)</strong></td>
+                                <td>Contraindicated</td>
+                                <td>Caution</td>
+                                <td>Caution</td>
+                                <td>Caution</td>
+                                <td>Adjust dose</td>
+                                <td>Adjust dose</td>
+                                <td>Safe</td>
+                                <td>Contraindicated</td>
+                                <td>Contraindicated</td>
+                            </tr>
+                            <tr>
+                                <td><strong>First-line Use</strong></td>
+                                <td>YES</td>
+                                <td>NO</td>
+                                <td>Alternative</td>
+                                <td>Alternative</td>
+                                <td>Type 1 DM</td>
+                                <td>Alternative</td>
+                                <td>Alternative</td>
+                                <td>Alternative</td>
+                                <td>Alternative</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <h3>Treatment Algorithm Flowchart</h3>
+                <div class="info-box" style="margin-top: 20px; background: #e8f4f8; border-left-color: #3498db;">
+                    <strong>Type 2 DM Management:</strong><br><br>
+                    <strong>Step 1 - Lifestyle:</strong> Diet, exercise, weight loss → If HbA1c target not met<br><br>
+                    <strong>Step 2 - Monotherapy:</strong> 
+                    <ul style="margin: 10px 0 0 20px;">
+                        <li><strong>First choice:</strong> Metformin (if tolerated and eGFR ≥ 30)</li>
+                        <li><strong>Alternative:</strong> Sitagliptin, Empagliflozin</li>
+                        <li><strong>AVOID first-line:</strong> Glibenclamide, Insulin</li>
+                    </ul><br>
+                    <strong>Step 3 - Dual Therapy:</strong> Add second agent (combine different classes)
+                    <ul style="margin: 10px 0 0 20px;">
+                        <li>Metformin + Sitagliptin</li>
+                        <li>Metformin + SGLT2i</li>
+                        <li>Metformin + Glimepiride (if absolutely needed)</li>
+                    </ul><br>
+                    <strong>Step 4 - Triple/Insulin:</strong> Consider insulin if target not met with triple therapy
+                </div>
+
+                <h3>Red Flag Symptoms to Remember</h3>
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 15px; margin-top: 20px;">
+                    <div style="background: #ffebee; padding: 15px; border-radius: 5px; border-left: 4px solid #e74c3c;">
+                        <strong>🚨 Hypoglycemia</strong><br>
+                        Sweating, tremor, anxiety, tachycardia, confusion, seizure, coma
+                    </div>
+                    <div style="background: #fff3e0; padding: 15px; border-radius: 5px; border-left: 4px solid #f39c12;">
+                        <strong>⚠️ Lactic Acidosis</strong><br>
+                        Muscle pain, SOB, nausea, fatigue, respiratory acidosis, normal glucose
+                    </div>
+                    <div style="background: #f3e5f5; padding: 15px; border-radius: 5px; border-left: 4px solid #9c27b0;">
+                        <strong>⛔ Euglycemic DKA</strong><br>
+                        Nausea, vomiting, abdominal pain, SOB, <strong>NORMAL glucose</strong> with acidosis
+                    </div>
+                    <div style="background: #e8f5e9; padding: 15px; border-radius: 5px; border-left: 4px solid #4caf50;">
+                        <strong>👁️ Pancreatitis</strong><br>
+                        Severe abdominal pain, elevated lipase/amylase, with DPP-4 inhibitors
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2024 Anti-Diabetic Drugs Learning Portal | Created for Pharmacy Students | Educational Resource</p>
+        <p style="font-size: 0.9em; margin-top: 10px; opacity: 0.8;">Disclaimer: This portal is for educational purposes. Always consult official guidelines and medical professionals for clinical decisions.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
